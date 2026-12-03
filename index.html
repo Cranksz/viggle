@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#080b12">
+  <title>VSplat Pocket Viewer</title>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <main class="panel">
+    <h1>VSplat Pocket Viewer</h1>
+    <p>Choose a Viggle .vsplat file. Drag to orbit and pinch to zoom.</p>
+    <label class="pick">Choose .vsplat <input id="file" type="file" accept=".vsplat"></label>
+    <button id="reset">Reset view</button>
+    <p id="status">Starting renderer…</p>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
